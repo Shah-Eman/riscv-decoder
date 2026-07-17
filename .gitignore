@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.d
+
+# Compilation-pipeline intermediates
+*.i
+*.s
+
+# Editor / OS cruft
+*.swp
+.DS_Store
